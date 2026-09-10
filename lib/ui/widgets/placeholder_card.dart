@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class InitialCard extends StatelessWidget {
-  const InitialCard({super.key});
+class PlaceholderCard extends StatelessWidget {
+  const PlaceholderCard({super.key});
 
   @override
   Widget build(BuildContext context) {

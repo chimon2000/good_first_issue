@@ -47,11 +47,11 @@ void main() {
     );
 
     // Verify that loading displays.
-    expect(find.byType(InitialCard), findsOneWidget);
+    expect(find.byType(PlaceholderCard), findsOneWidget);
 
     await tester.pump();
 
-    expect(find.byType(EmptyCard), findsOneWidget);
+    expect(find.byType(PlaceholderCard), findsOneWidget);
 
     await tester.tap(find.byKey(const Key(HomePage.scrollToTopButtonKey)));
   });
@@ -76,7 +76,7 @@ void main() {
     );
 
     // Verify that loading displays.
-    expect(find.byType(InitialCard), findsOneWidget);
+    expect(find.byType(PlaceholderCard), findsOneWidget);
 
     await tester.tap(find.byIcon(Icons.more_vert));
 
@@ -115,7 +115,7 @@ void main() {
     );
 
     // Verify that loading displays.
-    expect(find.byType(InitialCard), findsOneWidget);
+    expect(find.byType(PlaceholderCard), findsOneWidget);
 
     await tester.pump();
 
