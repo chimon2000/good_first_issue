@@ -73,9 +73,9 @@ class HomePageState extends ConsumerState<HomePage> {
           ),
           Flexible(
             child: queryResultState.when(
-              loading: () => const InitialCard(),
+              loading: () => const PlaceholderCard(),
               data: (state) => state.issues.isEmpty
-                  ? const EmptyCard()
+                  ? const PlaceholderCard()
                   : IssueListDataView(
                       issuesQueryResult: state,
                     ),
