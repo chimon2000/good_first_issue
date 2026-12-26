@@ -102,6 +102,12 @@ var projects = {
     "name": "Docz",
     "q": "repo:pedronauck/docz is:issue is:open label:\"good first issue\""
   },
+  "prism": {
+    "name": "Prism",
+    "description": "Check translations and test checkout accessibility.",
+    "q":
+        "repo:ThamaraiselvanS2005/prism is:issue is:open no:assignee label:\"good first issue\""
+  },
   "react-navigation": {
     "name": "React Navigation",
     "q":
